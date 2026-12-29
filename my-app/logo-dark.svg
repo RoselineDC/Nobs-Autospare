@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 330 80" role="img" aria-label="Nobs Auto Spares">
+<polygon points="40,5 70,22.5 70,57.5 40,75 10,57.5 10,22.5" fill="#282f62"/>
+<path d="M28 54 V26 M52 54 V26" stroke="#fff" stroke-width="7.5" fill="none"/>
+<polygon points="24.25,26 31.75,26 55.75,54 48.25,54" fill="#b24d4d"/>
+<text x="84" y="47" font-family="Montserrat,Arial Black,Arial,sans-serif" font-weight="800" font-size="36" letter-spacing="2" fill="#fff">NOBS</text>
+<text x="85" y="66" font-family="Montserrat,Arial,sans-serif" font-weight="700" font-size="12.5" letter-spacing="5.2" fill="#b24d4d">AUTO SPARES</text>
+</svg>
