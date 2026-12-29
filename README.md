@@ -56,6 +56,128 @@ Midnight Navy will be the dominant colour, while Electric Blue will be used sele
 
 ---
 
+## Our Mission & Vision
+
+### Our Mission
+
+To make automotive spare parts easier to find and access by connecting customers with suitable sourcing solutions for their vehicle needs, including rare, hard-to-find and discontinued components.
+
+### Our Vision
+
+To become a trusted automotive parts sourcing partner, recognised for helping customers find the parts they need through reliable supplier connections, competitive sourcing and accessible delivery solutions across Africa.
+
+---
+
+## Target Customers
+
+Nobs Autospare aims to serve a broad range of customers with different automotive parts requirements.
+
+Our potential customer groups include:
+
+- **Individual Vehicle Owners:** People looking for replacement parts, maintenance components or specific vehicle accessories.
+- **Vehicle Repair Workshops:** Mechanics and repair businesses sourcing components for customer vehicles.
+- **Automotive Garages:** Businesses requiring dependable access to different automotive parts.
+- **Vehicle Dealers:** Dealers and resellers looking for parts to support vehicle maintenance and repairs.
+- **Fleet Operators:** Businesses managing multiple vehicles that require ongoing maintenance and replacement components.
+- **Owners of Older Vehicles:** Customers searching for rare, discontinued or difficult-to-source components.
+- **Automotive Enthusiasts:** Owners of performance, luxury, classic and specialised vehicles.
+
+---
+
+## Products & Services
+
+Nobs Autospare focuses on automotive spare-parts sourcing and supply.
+
+### Automotive Spare Parts
+
+Sourcing solutions for different vehicle systems and components, potentially including:
+
+- Engine components.
+- Transmission and drivetrain parts.
+- Suspension and steering components.
+- Brake system components.
+- Electrical and electronic components.
+- Cooling system components.
+- Fuel system components.
+- Body and exterior components.
+- Interior components.
+- Filters, belts and general service parts.
+
+The actual product range and availability should be confirmed with the business.
+
+### Specialised Parts Sourcing
+
+Assistance with locating:
+
+- Rare automotive components.
+- Discontinued spare parts.
+- Hard-to-find vehicle-specific components.
+- Older vehicle replacement parts.
+- Specialised components for luxury and performance vehicles.
+
+### Parts Sourcing Assistance
+
+Customers can submit vehicle and component details for assistance with identifying and sourcing suitable parts.
+
+### Quotation Assistance
+
+Customers can request quotations and receive information about availability, pricing and delivery arrangements.
+
+---
+
+## Vehicle Makes We Support
+
+Nobs Autospare aims to cater to a wide range of vehicle manufacturers and models.
+
+Examples of vehicle brands that may be relevant to the business include:
+
+- Toyota
+- Ford
+- Volkswagen
+- BMW
+- Mercedes-Benz
+- Audi
+- Nissan
+- Isuzu
+- Mazda
+- Honda
+- Hyundai
+- Kia
+- Chevrolet
+- Land Rover
+- Jeep
+- Mitsubishi
+- Subaru
+- Renault
+- Peugeot
+- Volvo
+- Porsche
+- Lexus
+
+This is an indicative list, not a confirmed catalogue of supported brands. Actual sourcing capability should be verified with Nobs Autospare.
+
+---
+
+## Sourcing & Delivery Across Africa
+
+Nobs Autospare aims to make automotive spare parts more accessible by helping customers locate components through supplier sourcing solutions.
+
+The sourcing approach may involve:
+
+- Identifying the correct component using vehicle information.
+- Searching for suitable suppliers.
+- Comparing available sourcing options.
+- Confirming availability and pricing.
+- Arranging delivery according to the agreed quotation.
+
+### Delivery Coverage
+
+The business aims to extend its sourcing and delivery solutions across Africa.
+
+Specific countries, delivery timelines, shipping costs, customs requirements and available delivery methods should be confirmed before being published as guaranteed services.
+
+---
+
 ## Why Choose Nobs Autospare?
 
 Finding the right automotive spare part should not be a frustrating experience. Nobs Autospare aims to simplify the process by helping customers access reliable sourcing solutions for a wide range of vehicle makes and models.
@@ -92,23 +214,7 @@ The proposed website will include the following pages:
 
 ---
 
-## Core Services and Features
-
-### Automotive Parts Sourcing
-
-Nobs Autospare aims to source parts for a wide range of vehicles, including:
-
-- Passenger vehicles.
-- SUVs and crossovers.
-- Pickup trucks.
-- Luxury vehicles.
-- Sports and performance vehicles.
-- Commercial vehicles.
-- Older and discontinued vehicle models.
-
-### Rare and Discontinued Parts
-
-One of the business's key differentiators is its focus on helping customers locate rare, hard-to-find and discontinued automotive components through supplier sourcing.
+## Core Website Features
 
 ### Find a Part
 
@@ -224,6 +330,63 @@ The blog will serve as an automotive knowledge and information centre, helping c
 - Signs Your Vehicle May Need New Suspension Components.
 
 Blog content should be original, researched and fact-checked using reliable automotive manufacturers and aftermarket technical resources.
+
+---
+
+## Contact Information
+
+Customers should be able to reach Nobs Autospare through the website.
+
+The Contact page is intended to include:
+
+- Business telephone number.
+- WhatsApp contact.
+- Business email address.
+- Physical business address, if applicable.
+- Contact enquiry form.
+- Relevant business location information.
+
+Official contact details will be added once confirmed by the business.
+
+---
+
+## Future Website Features
+
+The website may expand over time as the business and its digital requirements grow.
+
+### Customer Quotation Management
+
+Allow customers to view submitted requests, quotation details and request statuses.
+
+### Order Tracking
+
+Provide customers with updates about confirmed orders and delivery progress.
+
+### Vehicle Directory
+
+Allow visitors to explore supported vehicle manufacturers, models and years.
+
+### Parts Catalogue
+
+Introduce a searchable parts catalogue if reliable product and inventory information becomes available.
+
+### Customer Accounts
+
+Allow registered customers to manage their enquiries, quotations and order information.
+
+### Supplier Management
+
+Potentially introduce internal tools for managing suppliers, sourcing requests, quotations and availability.
+
+### Blog Management
+
+Provide an administration interface for creating, editing and publishing automotive articles.
+
+### Notifications
+
+Send customers email or other appropriate notifications when quotation requests are received or updated.
+
+These features are future possibilities and are not necessarily part of the initial website release.
 
 ---
 
