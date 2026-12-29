@@ -1,18 +1,33 @@
+
+import Image from "next/image";
 import React from "react";
 
-export default function AutomotiveHeroBackground({ children }: { children?: React.ReactNode }) {
+export default function AutomotiveHeroBackground({
+  children,
+}: {
+  children?: React.ReactNode;
+}) {
   return (
-    <section className="relative isolate min-h-[650px] overflow-hidden bg-[#0B1F3A]">
-      <div
-        className="absolute right-0 -top-[35%] -z-20 h-[125%] aspect-[4/5] max-w-full bg-cover bg-center" style={{
-          backgroundImage: "url('/automotive-hero-bg.jpg')",
-          maskImage: "linear-gradient(to right, transparent, black 35%)",
-        }}
-      />
-      <div className="absolute inset-0 -z-10 bg-[#0B1F3A]/30" />
-      <div className="absolute inset-0 -z-10 bg-linear-to-r from-[#071426]/80 via-[#0B1F3A]/30 to-transparent" />
-      <div className="absolute inset-0 -z-10 bg-linear-to-t from-[#071426]/60 via-transparent to-transparent" />
-      {children}
+    <section className="relative isolate overflow-hidden bg-[#0B1F3A]">
+      {/* Preserve the complete original image */}
+      <div className="absolute inset-x-0 top-0 -z-20 h-80 md:h-full">
+        <Image
+          src="/hero/automotive-hero-bg.png"
+          alt=""
+          fill
+          preload
+          sizes="100vw"
+          className="object-contain object-right"
+        />
+      </div>
+
+      {/* Text readability overlays */}
+      <div className="absolute inset-0 z-10 bg-gradient-to-r from-[#071426]/70 via-[#0B1F3A]/25 to-transparent" />
+
+      <div className="relative z-20 h-full">
+        {children}
+      </div>
+
     </section>
   );
 }
